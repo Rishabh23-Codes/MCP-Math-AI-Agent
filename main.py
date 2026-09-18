@@ -16,6 +16,8 @@ async def main():
             'args': ['mcp_server.py']
         }
     })
+    
+
     tools = await client.get_tools()
 
     llm=ChatGroq(model='llama-3.1-8b-instant',
